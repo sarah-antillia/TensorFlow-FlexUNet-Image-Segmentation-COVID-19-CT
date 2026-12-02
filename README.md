@@ -94,8 +94,8 @@ Expand the downloaded and put it under the <b>./dataset</b> folder.
     │   ├─images
     │   └─masks
     └─valid
-         ├─images
-         └─masks
+        ├─images
+        └─masks
 </pre>
 <br>
 <b>COVID-19-CT Statistics</b><br>
@@ -122,9 +122,9 @@ The folder structure of the original train dataset is as follows.
 ...
   │   └─radiopaedia_40_86625_0.nii
   └─lung_mask
-       ├─oronacases_org_001.nii
+      ├─oronacases_org_001.nii
 ...
-       └─radiopaedia_40_86625_0.nii
+      └─radiopaedia_40_86625_0.nii
 </pre>
 We generated our own COVID-19-CT dataset from all pairs of *.nii files in <b>ct_scans</b> and <b>lung_and_infection_mask</b> folders
 by using a simple Python script <a href="./generator/ImageMaskDatasetGenerator.py">ImageMaskDatasetGenerator.py</a>.
